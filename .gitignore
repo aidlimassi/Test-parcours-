@@ -7,3 +7,16 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+.mcp.json
+.playwright-mcp/console-2026-11-26T15-51-47-333Z.log
+.playwright-mcp/console-2026-11-26T15-56-52-323Z.log
+.playwright-mcp/console-2026-11-26T15-58-26-600Z.log
+.playwright-mcp/console-2026-11-26T15-58-33-052Z.log
+.playwright-mcp/page-2026-11-26T15-57-06-823Z.yml
+.playwright-mcp/page-2026-11-26T15-57-47-077Z.yml
+.playwright-mcp/page-2026-11-26T15-58-26-662Z.yml
+.playwright-mcp/page-2026-11-26T15-58-33-301Z.yml
+.vscode/mcp.json.bak
+.playwright-mcp/console-2026-11-26T15-57-06-746Z.log
+.playwright-mcp/page-2026-11-29T20-41-38-526Z.yml
+.playwright-mcp/page-2026-11-29T20-41-55-344Z.yml
